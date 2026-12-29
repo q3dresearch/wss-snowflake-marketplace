@@ -1,12 +1,12 @@
 # Data shape
 
-*Generated 2026-12-22T11:40:41Z by `wss schema` from the derived rows. Do not hand-edit — regenerate after any derive.*
+*Generated 2026-12-29T12:38:22Z by `wss schema` from the derived rows. Do not hand-edit — regenerate after any derive.*
 
 **You should not need to download anything to read this.**
 
-- **176,241 observations** across 4 partition(s), in **1 series**
-  - `snowflake.marketplace.listings` — 176,241 rows, **4922 entities**
-- Raw: 14 file(s), 1,344,067 bytes on disk, 14 capture date(s), 2026-09-24 → 2026-12-22
+- **189,771 observations** across 4 partition(s), in **1 series**
+  - `snowflake.marketplace.listings` — 189,771 rows, **4973 entities**
+- Raw: 15 file(s), 1,449,070 bytes on disk, 15 capture date(s), 2026-09-24 → 2026-12-29
 
 ## Sources
 
@@ -26,9 +26,9 @@ series_id, entity_id, observed_at, captured_at, metric, value, unit, source_id, 
 
 | metric | series | rows | entities | type | unit | distinct | range / samples |
 | --- | --- | ---: | ---: | --- | --- | ---: | --- |
-| `listed` | snowflake.marketplace.listings | 58,747 | 4922 | bool | count | 1 | `1` |
-| `product_slug` | snowflake.marketplace.listings | 58,747 | 4922 | text |  | 4927 | `1q-1q-us-consumer-audien`, `1q-1q-us-consumer-foot-t`, `2150-datavault-builder-a` |
-| `slug_first_token` | snowflake.marketplace.listings | 58,747 | 4922 | text |  | 1126 | `1q`, `2150`, `2iq` |
+| `listed` | snowflake.marketplace.listings | 63,257 | 4973 | bool | count | 1 | `1` |
+| `product_slug` | snowflake.marketplace.listings | 63,257 | 4973 | text |  | 4982 | `1q-1q-us-consumer-audien`, `1q-1q-us-consumer-foot-t`, `2150-datavault-builder-a` |
+| `slug_first_token` | snowflake.marketplace.listings | 63,257 | 4973 | text |  | 1136 | `1q`, `2150`, `2iq` |
 
 ## Partitions
 

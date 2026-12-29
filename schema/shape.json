@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-22T11:40:41Z",
+  "generated_at": "2026-12-29T12:38:22Z",
   "note": "Inferred from the derived rows by `wss schema`, not hand-written. Regenerate after any derive.",
   "sources": {
     "snowflake.marketplace.listings": {
@@ -15,7 +15,7 @@
     }
   },
   "observations": {
-    "rows": 176241,
+    "rows": 189771,
     "columns": [
       "series_id",
       "entity_id",
@@ -36,8 +36,8 @@
     ],
     "series": {
       "snowflake.marketplace.listings": {
-        "rows": 176241,
-        "entities": 4922,
+        "rows": 189771,
+        "entities": 4973,
         "entity_id_samples": [
           "GZ1M6Z10S5AI",
           "GZ1M6Z10S5EE",
@@ -56,13 +56,13 @@
   },
   "metrics": {
     "listed": {
-      "rows": 58747,
+      "rows": 63257,
       "unit": "count",
       "type": "bool",
       "series": [
         "snowflake.marketplace.listings"
       ],
-      "entities": 4922,
+      "entities": 4973,
       "distinct_values": 1,
       "empty": 0,
       "samples": [
@@ -70,14 +70,14 @@
       ]
     },
     "product_slug": {
-      "rows": 58747,
+      "rows": 63257,
       "unit": "",
       "type": "text",
       "series": [
         "snowflake.marketplace.listings"
       ],
-      "entities": 4922,
-      "distinct_values": 4927,
+      "entities": 4973,
+      "distinct_values": 4982,
       "empty": 0,
       "samples": [
         "1q-1q-us-consumer-audience-",
@@ -86,14 +86,14 @@
       ]
     },
     "slug_first_token": {
-      "rows": 58747,
+      "rows": 63257,
       "unit": "",
       "type": "text",
       "series": [
         "snowflake.marketplace.listings"
       ],
-      "entities": 4922,
-      "distinct_values": 1126,
+      "entities": 4973,
+      "distinct_values": 1136,
       "empty": 0,
       "samples": [
         "1q",
@@ -103,10 +103,10 @@
     }
   },
   "raw": {
-    "files": 14,
-    "bytes_on_disk": 1344067,
-    "capture_dates": 14,
+    "files": 15,
+    "bytes_on_disk": 1449070,
+    "capture_dates": 15,
     "first_capture": "2026-09-24T12:18:08Z",
-    "last_capture": "2026-12-22T11:40:35Z"
+    "last_capture": "2026-12-29T12:38:17Z"
   }
 }
